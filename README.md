@@ -29,18 +29,18 @@ Off the clock I fly small planes and once ran a craft coffee shop.
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [shayne/yargs](https://github.com/shayne/yargs) ([v2.0.0](https://github.com/shayne/yargs/releases/tag/v2.0.0), 5 days ago)
   - Reflection-based, generics-first Go CLI parser with typed flags, subcommands, and help generation.
-- [yeetrun/yeet](https://github.com/yeetrun/yeet) ([v0.11.18](https://github.com/yeetrun/yeet/releases/tag/v0.11.18), 5 days ago)
+- [yeetrun/yeet](https://github.com/yeetrun/yeet) ([v0.11.18](https://github.com/yeetrun/yeet/releases/tag/v0.11.18), 6 days ago)
   - Yeet development and CLI releases moved to yeetrun/yeet-os. Standalone Catch is frozen at v0.11.18.
 
 ### Recent starred projects
 
-- [morluto/rea](https://github.com/morluto/rea) (488924)
+- [morluto/rea](https://github.com/morluto/rea) (489344)
   - Reverse engineer anything with agents, from app behavior down to native binaries.
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (37901)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (37923)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (431)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
 - [ZimengXiong/tinyTouch](https://github.com/ZimengXiong/tinyTouch) (1669)
   - authenticate, sudo, login with your fingerprint wire(less)ly without having to spend $149 at the cost of some security
-- [mattpocock/skills](https://github.com/mattpocock/skills) (338824)
+- [mattpocock/skills](https://github.com/mattpocock/skills) (339294)
   - Skills for Real Engineers. Straight from my .agents directory.
