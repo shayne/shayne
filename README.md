@@ -8,10 +8,10 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
+- [shayne/nixos-config](https://github.com/shayne/nixos-config) (today)
+  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (1 day ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [shayne/nixos-config](https://github.com/shayne/nixos-config) (1 day ago)
-  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (2 days ago)
   - Yeet VM image bundles
 - [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (3 days ago)
@@ -29,18 +29,18 @@ Off the clock I fly small planes and once ran a craft coffee shop.
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [shayne/yargs](https://github.com/shayne/yargs) ([v2.0.0](https://github.com/shayne/yargs/releases/tag/v2.0.0), 6 days ago)
   - Reflection-based, generics-first Go CLI parser with typed flags, subcommands, and help generation.
-- [yeetrun/yeet](https://github.com/yeetrun/yeet) ([v0.11.18](https://github.com/yeetrun/yeet/releases/tag/v0.11.18), 6 days ago)
+- [yeetrun/yeet](https://github.com/yeetrun/yeet) ([v0.11.18](https://github.com/yeetrun/yeet/releases/tag/v0.11.18), 7 days ago)
   - Yeet development and CLI releases moved to yeetrun/yeet-os. Standalone Catch is frozen at v0.11.18.
 
 ### Recent starred projects
 
-- [morluto/rea](https://github.com/morluto/rea) (489872)
-  - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/GkcryMnJDM
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (37946)
+- [morluto/rea](https://github.com/morluto/rea) (490280)
+  - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (37983)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (431)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
-- [ZimengXiong/tinyTouch](https://github.com/ZimengXiong/tinyTouch) (1670)
+- [ZimengXiong/tinyTouch](https://github.com/ZimengXiong/tinyTouch) (1671)
   - authenticate, sudo, login with your fingerprint wire(less)ly without having to spend $149 at the cost of some security
-- [mattpocock/skills](https://github.com/mattpocock/skills) (339861)
+- [mattpocock/skills](https://github.com/mattpocock/skills) (340243)
   - Skills for Real Engineers. Straight from my .agents directory.
