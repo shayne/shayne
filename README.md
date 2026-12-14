@@ -10,22 +10,22 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (today)
-  - Docs website for yeetrun.com
-- [shayne/nixos-config](https://github.com/shayne/nixos-config) (7 days ago)
-  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (7 days ago)
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (today)
   - Yeet VM image bundles
+- [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (1 day ago)
+  - Docs website for yeetrun.com
+- [shayne/nixos-config](https://github.com/shayne/nixos-config) (8 days ago)
+  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 - [yeetrun/yeet](https://github.com/yeetrun/yeet) (2 weeks ago)
   - Yeet development and CLI releases moved to yeetrun/yeet-os. Standalone Catch is frozen at v0.11.18.
 
 ### Recent releases
 
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.12.31](https://github.com/yeetrun/yeet-os/releases/tag/v0.12.31), today)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.3](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.3), today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.3.8-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.3.8-yeet-v1), 7 days ago)
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([qemu-ubuntu-26.04-amd64-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/qemu-ubuntu-26.04-amd64-v1), today)
   - Yeet VM image bundles
-- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 13 days ago)
+- [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 2 weeks ago)
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [shayne/yargs](https://github.com/shayne/yargs) ([v2.0.0](https://github.com/shayne/yargs/releases/tag/v2.0.0), 2 weeks ago)
   - Reflection-based, generics-first Go CLI parser with typed flags, subcommands, and help generation.
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3126)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3291)
   - Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.
-- [morluto/rea](https://github.com/morluto/rea) (498421)
+- [morluto/rea](https://github.com/morluto/rea) (499162)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38398)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38415)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
