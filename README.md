@@ -8,12 +8,12 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (1 day ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (today)
+  - Yeet VM image bundles
 - [shayne/nixos-config](https://github.com/shayne/nixos-config) (1 day ago)
   - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (1 day ago)
-  - Yeet VM image bundles
 - [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (2 days ago)
   - Docs website for yeetrun.com
 - [yeetrun/yeet](https://github.com/yeetrun/yeet) (2 weeks ago)
@@ -21,10 +21,10 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent releases
 
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.3.9-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.3.9-yeet-v1), today)
-  - Yeet VM image bundles
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.3](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.3), 1 day ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.6](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.6), today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), today)
+  - Yeet VM image bundles
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 2 weeks ago)
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 - [shayne/yargs](https://github.com/shayne/yargs) ([v2.0.0](https://github.com/shayne/yargs/releases/tag/v2.0.0), 2 weeks ago)
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3403)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3499)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (500077)
+- [morluto/rea](https://github.com/morluto/rea) (500871)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38438)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38469)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
