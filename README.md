@@ -21,7 +21,7 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent releases
 
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.6](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.6), today)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), today)
   - Yeet VM image bundles
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3577)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3584)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (501775)
+- [morluto/rea](https://github.com/morluto/rea) (501963)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38487)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38490)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
