@@ -8,21 +8,21 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
+- [shayne/nixos-config](https://github.com/shayne/nixos-config) (today)
+  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 - [friendlyventures/codename-home](https://github.com/friendlyventures/codename-home) (today)
-  - Docker installer and binary releases for the Codename messaging pilot
+  - Self-hosted Codename messaging for households and friends. Run the public GHCR image with Docker Compose.
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (1 day ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (2 days ago)
   - Yeet VM image bundles
-- [shayne/nixos-config](https://github.com/shayne/nixos-config) (3 days ago)
-  - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 - [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (4 days ago)
   - Docs website for yeetrun.com
 
 ### Recent releases
 
-- [friendlyventures/codename-home](https://github.com/friendlyventures/codename-home) ([v0.7.0](https://github.com/friendlyventures/codename-home/releases/tag/v0.7.0), today)
-  - Docker installer and binary releases for the Codename messaging pilot
+- [friendlyventures/codename-home](https://github.com/friendlyventures/codename-home) ([v0.9.1](https://github.com/friendlyventures/codename-home/releases/tag/v0.9.1), today)
+  - Self-hosted Codename messaging for households and friends. Run the public GHCR image with Docker Compose.
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), today)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), 1 day ago)
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3625)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3635)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (502847)
+- [morluto/rea](https://github.com/morluto/rea) (502934)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38531)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38535)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
