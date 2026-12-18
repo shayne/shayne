@@ -8,15 +8,15 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
-- [shayne/nixos-config](https://github.com/shayne/nixos-config) (today)
+- [shayne/nixos-config](https://github.com/shayne/nixos-config) (1 day ago)
   - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (today)
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (1 day ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (1 day ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (2 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (2 days ago)
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (3 days ago)
   - Yeet VM image bundles
-- [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (4 days ago)
+- [yeetrun/yeet-website](https://github.com/yeetrun/yeet-website) (5 days ago)
   - Docs website for yeetrun.com
 
 ### Recent releases
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3649)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3657)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (503256)
+- [morluto/rea](https://github.com/morluto/rea) (503619)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38543)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38557)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
