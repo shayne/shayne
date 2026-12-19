@@ -21,11 +21,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent releases
 
-- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.1](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.1), today)
+- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.7](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.7), today)
   - Codename for Windows downloads and signed updates
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), today)
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), 1 day ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 1 day ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 2 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), 2 days ago)
   - Yeet VM image bundles
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3674)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3677)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (503947)
+- [morluto/rea](https://github.com/morluto/rea) (504049)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38569)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38577)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
