@@ -8,37 +8,37 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (today)
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (1 day ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
-- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) (today)
+- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) (1 day ago)
   - Codename for Windows downloads and signed updates
-- [shayne/nixos-config](https://github.com/shayne/nixos-config) (1 day ago)
+- [shayne/nixos-config](https://github.com/shayne/nixos-config) (2 days ago)
   - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (2 days ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (3 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (3 days ago)
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) (4 days ago)
   - Yeet VM image bundles
 
 ### Recent releases
 
-- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.7](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.7), today)
+- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.15](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.15), today)
   - Codename for Windows downloads and signed updates
 - [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), 1 day ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 2 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), 2 days ago)
+- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([guest-nixos-26.11-amd64-v3](https://github.com/yeetrun/yeet-vm-images/releases/tag/guest-nixos-26.11-amd64-v3), 3 days ago)
   - Yeet VM image bundles
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 2 weeks ago)
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3677)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3685)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (504049)
+- [morluto/rea](https://github.com/morluto/rea) (504306)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38577)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38582)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
