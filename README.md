@@ -25,20 +25,20 @@ Off the clock I fly small planes and once ran a craft coffee shop.
   - Codename for Windows downloads and signed updates
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.3.10-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.3.10-yeet-v1), today)
   - Yeet VM image bundles
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), 1 day ago)
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), 2 days ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
-- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 2 days ago)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 3 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 2 weeks ago)
   - why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3704)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3707)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (504835)
+- [morluto/rea](https://github.com/morluto/rea) (505026)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38598)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38614)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (432)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
