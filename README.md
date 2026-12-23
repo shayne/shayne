@@ -21,7 +21,7 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent releases
 
-- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.66](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.66), today)
+- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.68](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.68), today)
   - Codename for Windows downloads and signed updates
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.4-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.4-yeet-v1), 1 day ago)
   - Yeet VM image bundles
@@ -34,11 +34,11 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3749)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3752)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (507813)
+- [morluto/rea](https://github.com/morluto/rea) (507938)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38777)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38787)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (433)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
