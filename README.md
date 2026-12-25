@@ -8,12 +8,12 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (today)
+  - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [shayne/dot-telegram-bridge](https://github.com/shayne/dot-telegram-bridge) (today)
   - Talk to your Dot from a private Telegram chat using MCP Events.
 - [shayne/nixos-config](https://github.com/shayne/nixos-config) (4 days ago)
   - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) (4 days ago)
-  - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) (6 days ago)
   - Codename for Windows downloads and signed updates
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (8 days ago)
@@ -21,12 +21,12 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent releases
 
-- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.90](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.90), today)
+- [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.92](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.92), today)
   - Codename for Windows downloads and signed updates
+- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.63.0](https://github.com/friendlyventures/codename-node/releases/tag/v0.63.0), today)
+  - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.4-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.4-yeet-v1), 3 days ago)
   - Yeet VM image bundles
-- [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.11.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.11.1), 6 days ago)
-  - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.7](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.7), 7 days ago)
   - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) ([v5.1.0](https://github.com/JuliusBrussee/caveman/releases/tag/v5.1.0), 3 weeks ago)
@@ -34,9 +34,9 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3774)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3775)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (509864)
+- [morluto/rea](https://github.com/morluto/rea) (509957)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38873)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
