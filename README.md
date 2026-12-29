@@ -8,37 +8,37 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
-- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) (today)
-  - Run your own Pepper messaging node with Docker Compose. Includes a private web interface for setup and administration.
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) (today)
+  - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
 - [friendlyventures/pepper](https://github.com/friendlyventures/pepper) (today)
   - A self-hosted messenger for one-to-one conversations and small groups.
+- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) (today)
+  - Run your own Pepper messaging node with Docker Compose. Includes a private web interface for setup and administration.
 - [friendlyventures/dot-pepper-bridge](https://github.com/friendlyventures/dot-pepper-bridge) (today)
   - Connect Dot to Pepper for direct messages, photos and optional group replies.
 - [friendlyventures/pepper-hermes](https://github.com/friendlyventures/pepper-hermes) (today)
   - Chat with your Hermes Agent in Pepper. Only the owner can send it direct messages.
-- [friendlyventures/pepper-windows](https://github.com/friendlyventures/pepper-windows) (today)
-  - Download Pepper for Windows x64 and get signed app updates.
 
 ### Recent releases
 
-- [friendlyventures/pepper-windows](https://github.com/friendlyventures/pepper-windows) ([v1.1.0](https://github.com/friendlyventures/pepper-windows/releases/tag/v1.1.0), today)
+- [yeetrun/yeet-os](https://github.com/yeetrun/yeet-os) ([v0.13.8](https://github.com/yeetrun/yeet-os/releases/tag/v0.13.8), today)
+  - Run containers, VMs, binaries, and cron jobs on your own server. Home of the Yeet CLI, Catch, and Yeet OS.
+- [friendlyventures/pepper-windows](https://github.com/friendlyventures/pepper-windows) ([v1.1.3](https://github.com/friendlyventures/pepper-windows/releases/tag/v1.1.3), today)
   - Download Pepper for Windows x64 and get signed app updates.
-- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) ([v1.1.0](https://github.com/friendlyventures/pepper-node/releases/tag/v1.1.0), today)
+- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) ([v1.1.2](https://github.com/friendlyventures/pepper-node/releases/tag/v1.1.2), today)
   - Run your own Pepper messaging node with Docker Compose. Includes a private web interface for setup and administration.
 - [friendlyventures/codename-node](https://github.com/friendlyventures/codename-node) ([v0.68.1](https://github.com/friendlyventures/codename-node/releases/tag/v0.68.1), 2 days ago)
   - Run a self-hosted Codename messaging node with Docker Compose or the public GHCR image.
 - [friendlyventures/codename-windows](https://github.com/friendlyventures/codename-windows) ([v1.0.104](https://github.com/friendlyventures/codename-windows/releases/tag/v1.0.104), 2 days ago)
   - Codename for Windows downloads and signed updates
-- [yeetrun/yeet-vm-images](https://github.com/yeetrun/yeet-vm-images) ([kernel-linux-7.4-yeet-v1](https://github.com/yeetrun/yeet-vm-images/releases/tag/kernel-linux-7.4-yeet-v1), 7 days ago)
-  - Yeet VM image bundles
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3804)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3803)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (513957)
+- [morluto/rea](https://github.com/morluto/rea) (514280)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38991)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (38999)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (434)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
