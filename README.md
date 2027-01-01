@@ -8,37 +8,37 @@ Off the clock I fly small planes and once ran a craft coffee shop.
 
 ### Recent project contributions
 
+- [friendlyventures/pepper](https://github.com/friendlyventures/pepper) (today)
+  - A self-hosted messenger for one-to-one conversations and small groups.
+- [friendlyventures/pepper-linux](https://github.com/friendlyventures/pepper-linux) (today)
+  - Pepper for Linux · Debian packages, AppImage downloads and verified update metadata
 - [shayne/chatgpt-profiles](https://github.com/shayne/chatgpt-profiles) (today)
   - A macOS launcher for multiple ChatGPT accounts with shared local Codex threads.
 - [shayne/go-rss-telegram-bot](https://github.com/shayne/go-rss-telegram-bot) (today)
   - 
-- [friendlyventures/pepper](https://github.com/friendlyventures/pepper) (1 day ago)
-  - A self-hosted messenger for one-to-one conversations and small groups.
-- [friendlyventures/pepper-linux](https://github.com/friendlyventures/pepper-linux) (1 day ago)
-  - Pepper for Linux · Debian packages, AppImage downloads and verified update metadata
 - [shayne/nixos-config](https://github.com/shayne/nixos-config) (2 days ago)
   - Nix-managed nix-darwin and Home Manager configs for my macOS systems.
 
 ### Recent releases
 
-- [shayne/chatgpt-profiles](https://github.com/shayne/chatgpt-profiles) ([v0.12.1](https://github.com/shayne/chatgpt-profiles/releases/tag/v0.12.1), today)
-  - A macOS launcher for multiple ChatGPT accounts with shared local Codex threads.
-- [friendlyventures/pepper-windows](https://github.com/friendlyventures/pepper-windows) ([v1.1.35](https://github.com/friendlyventures/pepper-windows/releases/tag/v1.1.35), today)
+- [friendlyventures/pepper-windows](https://github.com/friendlyventures/pepper-windows) ([v1.1.39](https://github.com/friendlyventures/pepper-windows/releases/tag/v1.1.39), today)
   - Download Pepper for Windows x64 and get signed app updates.
-- [friendlyventures/pepper-linux](https://github.com/friendlyventures/pepper-linux) ([v1.1.11](https://github.com/friendlyventures/pepper-linux/releases/tag/v1.1.11), today)
+- [friendlyventures/pepper-linux](https://github.com/friendlyventures/pepper-linux) ([v1.1.15](https://github.com/friendlyventures/pepper-linux/releases/tag/v1.1.15), today)
   - Pepper for Linux · Debian packages, AppImage downloads and verified update metadata
-- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) ([v1.1.9](https://github.com/friendlyventures/pepper-node/releases/tag/v1.1.9), today)
+- [friendlyventures/pepper-node](https://github.com/friendlyventures/pepper-node) ([v1.1.12](https://github.com/friendlyventures/pepper-node/releases/tag/v1.1.12), today)
   - Run your own Pepper messaging node with Docker Compose. Includes a private web interface for setup and administration.
+- [shayne/chatgpt-profiles](https://github.com/shayne/chatgpt-profiles) ([v0.13.1](https://github.com/shayne/chatgpt-profiles/releases/tag/v0.13.1), today)
+  - A macOS launcher for multiple ChatGPT accounts with shared local Codex threads.
 - [shayne/dji-mic-3-ai-relay](https://github.com/shayne/dji-mic-3-ai-relay) ([build-701](https://github.com/shayne/dji-mic-3-ai-relay/releases/tag/build-701), 1 day ago)
   - Use the DJI Mic 3 link button for dictation, voice shortcuts, and Google Meet on macOS.
 
 ### Recent starred projects
 
-- [anshpay/simbox](https://github.com/anshpay/simbox) (3863)
+- [anshpay/simbox](https://github.com/anshpay/simbox) (3865)
   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-- [morluto/rea](https://github.com/morluto/rea) (518231)
+- [morluto/rea](https://github.com/morluto/rea) (518376)
   - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
-- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (39099)
+- [webadderallorg/Recordly](https://github.com/webadderallorg/Recordly) (39102)
   - Create polished demo videos without editing skills. Mac/Windows/Linux
 - [jeb5/YouTube-Subscriptions-RSS](https://github.com/jeb5/YouTube-Subscriptions-RSS) (434)
   - Generate an OPML file of RSS feeds for your YouTube subscriptions
